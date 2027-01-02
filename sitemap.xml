@@ -1,3 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://termux-tech.blogspot.com/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://termux-tech.blogspot.com/2022/11/run-termux-online-free-server-1.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.92</priority>
+  </url>
 </urlset>
